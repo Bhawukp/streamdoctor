@@ -1,0 +1,7 @@
+name = "streamdoctor-proxy"
+main = "proxy.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Comma-separated list of web origins allowed to call the proxy.
+ALLOWED_ORIGINS = "https://streamdoctor.vercel.app,http://localhost:3000"
