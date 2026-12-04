@@ -1,5 +1,7 @@
 # StreamDoctor
 
+**Live:** https://streamdoctor-wheat.vercel.app · [Streaming 101](https://streamdoctor-wheat.vercel.app/learn) · [Shaka error guides](https://streamdoctor-wheat.vercel.app/errors)
+
 **A check-up for your video streams.** Paste an HLS or DASH URL (or drop a manifest file) and StreamDoctor examines it like a patient:
 
 | Procedure | What it does |
